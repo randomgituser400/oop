@@ -1,0 +1,87 @@
+1 Encapsulation nədir və OOP-də hansı problemi həll edir?
+- Melumatlarimizin bir classin ichinde toplanmasidir ve melumatlarin qorunmasini gizliliyini  temin edir
+tehlukesizliyi artirirq nezaret edirik.
+2,private, protected və public access modifier-lərinin fərqlərini izah edin.
+ public-elcatandir herkes girebiler protected- sadece oz icaze verdiklerimiz girebiler , private heckim girebilmez
+
+3.Abstraction nədir və real layihələrdə niyə istifadə olunur?
+lazmsz detallari gizldb yalniz lazm olan hisseleri gostermekdir guvenlik teleb eden odenis sistemleri fln
+
+4.Abstract class ilə normal class arasındakı fərqlər hansılardır?
+classda ondan birbasa obyekt duzeldirsen ama abstratcda obyekt yaradila bilmir
+
+
+5. Pure virtual function nədir və hansı məqsədlə istifadə olunur?
+onun bodysi olmr ve mutleq override olunmalidir error verir olunmasa
+
+6.Inheritance nədir və kodun təkrar yazılmasının qarşısını necə alır?
+bir classn basqa classn xususuyyetlerini istifade edirik . kodu birdefe esas classda yaziriq deye tekrarn qarsisini alir
+
+7.C++-da inheritance növlərini izah edin.
+1.single - bir class yalniz esas classdan miras alir
+2.multiple - bir class bir nece coxlu classdan miras alabilir
+3. multilevel -bir class basqa classdan basqa classda digger classdan miras alr
+4.birnece child classlar yaranir
+
+8.Polymorphism nədir və hansı növləri mövcuddur?
+bir eyni funkisyanin ferqli isler gormesidir
+compile time runtime novleri var 1.kod yazilanda 2.program isleyende
+
+9.Static polymorphism ilə dynamic polymorphism arasındakı fərqləri izah edin.
+static funkisyanin hansi versiyasinin cagiildigi bilinir dynamicne program iseyerken bilinir
+
+10.Function overloading ilə function overriding arasındakı fərqlər nələrdir?
+overloading eyn adda ama ferqli parametirleri olur , overriding ferqli class parametirleri eynidir
+
+11. Virtual function nədir və niyə istifadə olunur?
+program isleyerken duzgun funkiysa secilsin  hansi classin isleyeceyini mueyyen edirik
+
+12. override açar sözünün məqsədi nədir?
+parent funkisyani childda deyisdirmek
+
+13.Constructor nədir və hansı növləri vardır?
+obyekt yaradilanda gelen funkisyadir , 
+default - parameter  olmr
+parameterized - olur
+copy - kopyalayir birini digerine 
+
+14.Destructor nədir və obyektin həyat dövründə hansı rolu oynayır?
+obyekt silinende isleyir obyekt yaradilir ve silinir
+
+15. Copy constructor nədir və nə zaman çağırılır?
+eyni classda olan obyekti basqa obyekte kocurur obyekt yaradilanda cagirilir
+
+
+
+16.this pointer nədir və hansı hallarda istifadə edilir?
+this pointer classda hazirda islediyiimizi gosterir, classda umuraciet etmeli olanda istifade edirik
+
+17.Upcasting nədir və niyə təhlükəsiz hesab olunur?
+child classini parente cevirmekdir cunki melumatlar itmir qorunur
+
+18.Downcasting nədir və hansı riskləri vardır?
+parenti childe cevirmekdir ve risklerierror olabiler datalar ite biler
+
+19.Dynamic memory allocation nədir və new/delete operatorları necə işləyir?
+dynamic memory yaddasin program isleyerken ayrilmasidir , new yer ayirir delete silir
+
+20.Virtual destructor nədir və inheritance zamanı niyə vacibdir?
+virtual keywordu ile yazilir destructorlarn islemesini temin edir ve inheritance zamani problem yarana biler
+
+21.Association, aggregation və composition arasındakı fərqləri izah edin.
+1.iki class birbirni taniyir elaqelidir
+2.bir class digerinden ayri olabiler
+3. bir class digerini idare edebilir
+
+22.Composition ilə inheritance arasındakı əsas fərqlər hansılardır və hansı hallarda biri digərindən
+üstün olur?
+inheritance bir class basqa classi xususiyyetlerini miras alir, composition bir class digger classi istifade edir
+
+23.Friend function nədir və encapsulation prinsipinə necə təsir edir?
+friendclassn kenardan  bir funkisyanin birbasa giris etmesine icaze verir datani gizletmek ucun ve gizliliyi pozur
+
+24.Operator overloading nədir və hansı operatorlar overload edilə bilər?
++-=.. classlara operatorlarn nece isleyeceyini teyin edirik , + - * ? == < > <= >= ()
+
+25.OOP-nin 4 əsas prinsipi birlikdə proqram təminatının inkişafına necə kömək edir?
+encapsulation inheritance abstraction polymorpizm sayesinde daha guvenli ve daha asan kod yaziriq
